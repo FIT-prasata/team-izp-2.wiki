@@ -1,0 +1,5 @@
+- konstanty: co definují, jaké operace jsou pro relace, jaké pro množiny, jaké jsou binární a podobně
+- uloží se všechny řádky to seznamu
+- v mainu iterace, při které se čte řádek po řádku s jednoduchým if-elsem, pokud řádek nemá identifikátor C, tak se rovnou vytiskne, jinak spustit funkci 'process_operation', kde se bude nacházet switch, který bude spouštět jednotlivé operace. 
+- v 'process_operation' se ověří, jestli je operace pro relace, nebo množiny a jestli tomu odpovídají vstupy (validační funkce, která se možná bude ještě větvit) 
+- utils funkce (pokud na ně neexistuje knihovna) 
